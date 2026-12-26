@@ -102,24 +102,6 @@
     combos {
         compatible = "zmk,combos";
 
-        arr-right-paren {
-            bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <6 7>;
-            layers = <1>;
-        };
-
-        arr-right-curly {
-            bindings = <&kp RIGHT_BRACE>;
-            key-positions = <7 8>;
-            layers = <1>;
-        };
-
-        arr-right-square-bracket {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <5 6>;
-            layers = <1>;
-        };
-
         def-mcommadot-to-fkeys+s+space {
             bindings = <&lt 3 LG(SPACE)>;
             key-positions = <27 26 28>;
@@ -187,6 +169,11 @@
             bindings = <&kp ESC>;
             key-positions = <1 2>;
         };
+
+        navmedia_toggle {
+            bindings = <&tog 5>;
+            key-positions = <4 5>;
+        };
     };
 
     keymap {
@@ -235,6 +222,15 @@
 &kp CARET         &kp UNDERSCORE        &kp EQUAL              &kp DOLLAR         &kp ASTERISK  &kp AMPERSAND  &kp LEFT_ALT   &kp TILDE         &kp RIGHT_SHIFT    &kp RIGHT_CONTROL
 &kp SINGLE_QUOTE  &kp PIPE              &kp MINUS              &kp DOUBLE_QUOTES  &kp PLUS      &trans         &kp BACKSLASH  &kp LESS_THAN     &kp GREATER_THAN   &kp SLASH
 &trans            &kp AT                &trans                 &trans
+            >;
+        };
+
+        nav_media {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans          &kp C_PLAY         &kp C_PAUSE      &kp C_STOP  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LEFT_ARROW  &kp DOWN_ARROW     &kp UP_ARROW     &kp RIGHT   &trans
+&trans  &trans  &trans  &trans  &trans  &trans          &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans      &trans
+&trans  &trans  &trans  &trans
             >;
         };
 
