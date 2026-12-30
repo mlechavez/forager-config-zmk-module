@@ -227,10 +227,10 @@
 
         nav_media {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans          &kp C_PLAY         &kp C_PAUSE      &kp C_STOP  &trans
-&trans  &trans  &trans  &trans  &trans  &kp LEFT_ARROW  &kp DOWN_ARROW     &kp UP_ARROW     &kp RIGHT   &trans
-&trans  &trans  &trans  &trans  &trans  &trans          &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans      &trans
-&trans  &trans  &trans  &trans
+&trans     &kp C_STOP  &kp C_PAUSE   &kp C_PLAY  &trans     &trans          &kp C_PLAY         &kp C_PAUSE      &kp C_STOP  &trans
+&trans     &kp LEFT    &kp UP_ARROW  &kp DOWN    &kp RIGHT  &kp LEFT_ARROW  &kp DOWN_ARROW     &kp UP_ARROW     &kp RIGHT   &trans
+&trans     &trans      &trans        &trans      &trans     &trans          &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans      &trans
+&kp SPACE  &trans      &trans        &kp SPACE
             >;
         };
 
