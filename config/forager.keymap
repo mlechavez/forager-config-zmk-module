@@ -220,7 +220,7 @@
 &kp LEFT_BRACE    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp HASH      &kp GRAVE      &kp PERCENT    &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp EXCLAMATION
 &kp CARET         &kp UNDERSCORE        &kp EQUAL              &kp DOLLAR         &kp ASTERISK  &kp AMPERSAND  &kp LEFT_ALT   &kp TILDE         &kp RIGHT_SHIFT    &kp RIGHT_CONTROL
 &kp SINGLE_QUOTE  &kp PIPE              &kp MINUS              &kp DOUBLE_QUOTES  &kp PLUS      &trans         &kp BACKSLASH  &kp LESS_THAN     &kp GREATER_THAN   &kp SLASH
-&trans            &kp AT                &trans                 &trans
+&kp DELETE            &kp AT                &trans                 &trans
             >;
         };
 
